@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Physics of Waves - Spring 2026</title>
+  <link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+  <header>
+    <svg class="wavefield" viewBox="0 0 900 180" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M-20 116 Q 38 54 96 116 T 212 116 T 328 116 T 444 116 T 560 116 T 676 116 T 792 116 T 908 116" />
+      <path d="M-20 142 Q 44 96 108 142 T 236 142 T 364 142 T 492 142 T 620 142 T 748 142 T 876 142" />
+      <path d="M-20 78 Q 50 32 120 78 T 260 78 T 400 78 T 540 78 T 680 78 T 820 78 T 960 78" />
+    </svg>
+    <div class="inner">
+      <p class="eyebrow">Department of Physics - IIT Kharagpur</p>
+      <h1 class="title">Physics of Waves</h1>
+      <p class="subtitle">Spring - 2026</p>
+    </div>
+  </header>
+
+  <nav aria-label="Main sections">
+    <div class="navwrap">
+      <button class="tab-btn active" data-tab="home" type="button">Home</button>
+      <button class="tab-btn" data-tab="tutorial" type="button">Tutorial</button>
+      <button class="tab-btn" data-tab="useful" type="button">Useful Stuff</button>
+    </div>
+  </nav>
+
+  <main>
+
+    <section class="page active" id="home">
+      <h2 class="section-head">Announcements</h2>
+      <div class="notice-grid">
+        <!-- <article class="card feature-card">
+          <span class="pill">End Sem</span>
+          <h3>End Sem Syllabus</h3>
+          <p>Electromagnetic Waves, Energy-momentum, Poynting's theorem, reflection and refraction, Stokes relations. Superposition of waves, Interference, Coherence. Two-beam and Multi-beam interference, Thin films, Newton's rings, Michelson Interferometers, Diffraction, Fraunhofer single slit diffraction and Grating, Polarisation, Birefringence, Phase shifters. Failure of classical physics, Planck's spectrum, Compton Effect, Davisson-Germer Experiment, de Broglie waves, Uncertainty principle. Observables and Hermitian Operators, Wave function and Schrodinger equation, Probability interpretation, One-dimensional problems.</p>
+        </article>
+        <article class="card feature-card compact">
+          <span class="pill warm">Repeat Mid Sem</span>
+          <h3>Exam Details</h3>
+          <p><strong>Date and Time:</strong> 10/04/2026, Friday, 5:00 - 7:00 PM<br><strong>Venue:</strong> M. Tech seminar room, Department of Physics</p>
+        </article> -->
+      </div>
+
+      <!-- <h2 class="section-head">Upload Preview</h2>
+      <div class="card upload-card">
+        <label class="dropzone" id="dropzone">
+          <input id="assetUpload" type="file" accept=".pdf,image/*" multiple>
+          <span class="upload-icon">+</span>
+          <strong>Choose or drop PDFs and pictures</strong>
+          <span>Preview files locally while editing. To publish, add final files to <code>assets/pdfs</code> or <code>assets/images</code>.</span>
+        </label>
+        <div class="preview-grid" id="previewGrid" aria-live="polite"></div>
+      </div> -->
+
+      <h2 class="section-head">Course Syllabus</h2>
+      <div class="module-grid">
+        <article class="card module-card"><span>Module 1 - 4 weeks</span><p>Review of Simple Harmonic Motion, Damped and Forced oscillations, Resonance, Coupled oscillations, Normal modes. Wave Motion, longitudinal and transverse waves, wave equation, plane waves, phase velocity, superposition, wave packets and group velocity, dispersion relations, two- and three-dimensional waves.</p></article>
+        <article class="card module-card"><span>Module 2 - 2 weeks</span><p>Vector Calculus, Electromagnetic Waves, Energy-momentum, Poynting's theorem, reflection and refraction, Stokes relations. Superposition of waves, Interference, Coherence.</p></article>
+        <article class="card module-card"><span>Module 3 - 2 weeks</span><p>Two-beam and Multi-beam interference, Fresnel Biprism and Mirrors, Newton's rings, Thin films, Michelson and Fabry-Perot Interferometers, Diffraction, Fraunhofer single slit diffraction and Grating, Polarisation, Birefringence, Retarders.</p></article>
+        <article class="card module-card"><span>Module 4 - 4 weeks</span><p>Failure of classical physics, Planck's spectrum, Compton Effect, Davisson-Germer Experiment and Thomson Experiment, de Broglie waves, Uncertainty principle. Observables and Hermitian Operators, Wave function and Schrodinger equation, Probability interpretation, One-dimensional problems.</p></article>
+      </div>
+
+      <h2 class="section-head">Course Instructors</h2>
+      <div class="instructor-grid">
+        <article class="instructor">
+          <div class="avatar-wrapper">
+            <img class="avatar" src="assets/images/sb.png" alt="Somnath Bharadwaj">
+            <img class="avatar" src="assets/images/rms.png" alt="Rickmoy Samanta">
+          </div>
+          <div class="name">Somnath Bharadwaj &amp; Rickmoy Samanta</div>
+          <div class="section-tag">Section 1</div>
+          <div class="instructor-links">
+            <a href="mailto:somnath@phy.iitkgp.ac.in">somnath@phy.iitkgp.ac.in</a>
+            <a href="mailto:rickmoysamanta@phy.iitkgp.ac.in">rickmoysamanta@phy.iitkgp.ac.in</a>
+          </div>
+        </article>
+        
+        <article class="instructor">
+          <img class="avatar" src="assets/images/ac.png" alt="Amreesh Chandra">
+          <div class="name">Amreesh Chandra</div>
+          <div class="section-tag">Section 2</div>
+          <div class="instructor-links">
+            <a href="mailto:achandra@phy.iitkgp.ac.in">achandra@phy.iitkgp.ac.in</a>
+          </div>
+        </article>
+        
+        <article class="instructor">
+          <img class="avatar" src="assets/images/ang.png" alt="Amar Nath Gupta">
+          <div class="name">Amar Nath Gupta</div>
+          <div class="section-tag">Section 3</div>
+          <div class="instructor-links">
+            <a href="mailto:ang@phy.iitkgp.ac.in">ang@phy.iitkgp.ac.in</a>
+          </div>
+        </article>
+        
+        <article class="instructor">
+          <img class="avatar" src="assets/images/psb.png" alt="P. Sekhar Burada">
+          <div class="name">P. Sekhar Burada</div>
+          <div class="section-tag">Section 4</div>
+          <div class="instructor-links">
+            <a href="mailto:psburada@phy.iitkgp.ac.in">psburada@phy.iitkgp.ac.in</a>
+          </div>
+        </article>
+      </div>
+
+      <h2 class="section-head">Time Table</h2>
+      <div class="card">
+        <!-- <p class="filenote">Add your final image as <code>assets/images/timetable.png</code>.</p> -->
+        <!-- <div class="image-frame"><img src="assets/images/timetable.png" alt="Course time table" data-placeholder="Time table image"></div> -->
+      </div>
+
+      <h2 class="section-head">Course Materials</h2>
+      <div class="card">
+        <!-- <ul class="filelist">
+          <li><span class="icon"></span><a href="assets/pdfs/Week_1.pdf">Week_1.pdf</a><span class="desc">Week 1 SHO</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Week_2_Damped.pdf">Week_2_Damped.pdf</a><span class="desc">Week 2 Damped</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Week3_Forced.pdf">Week3_Forced.pdf</a><span class="desc">Week 3 Forced</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Week3_Coupled.pdf">Week3_Coupled.pdf</a><span class="desc">Week 3 Coupled</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Waves_Week4.pdf">Waves_Week4.pdf</a><span class="desc">Week 4 Waves</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Week4-5dispersion.pdf">Week4-5dispersion.pdf</a><span class="desc">Week 4-5 Dispersion</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/EM_waves.pdf">EM_waves.pdf</a><span class="desc">EM Waves</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Optics_MMB.pdf">Optics_MMB.pdf</a><span class="desc">Optics Interference</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Diffraction.pdf">Diffraction.pdf</a><span class="desc">Diffraction</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Polarization_6-2hrs.pdf">Polarization_6-2hrs.pdf</a><span class="desc">Polarization</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Quantum Mechanics 1st week.pdf">Quantum Mechanics 1st week.pdf</a><span class="desc">Quantum Mechanics Intro</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/QM_Uncertainity_Schroedinger.pdf">QM_Uncertainity_Schroedinger.pdf</a><span class="desc">Uncertainty + Probability</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Schroedinger_Eq.pdf">Schroedinger_Eq.pdf</a><span class="desc">Schrodinger Eq. + Particle in a box</span></li>
+        </ul> -->
+        <p class="filenote">PDFs will be uploaded soon.</p>
+      </div>
+
+      <h2 class="section-head">Important Announcement</h2>
+      <div class="card">
+        <!-- <p class="filenote">Add your final announcement image as <code>assets/images/announcement.png</code>.</p> -->
+        <!-- <div class="image-frame"><img src="assets/images/announcement.png" alt="Important announcement" data-placeholder="Announcement image"></div> -->
+      </div>
+
+      <h2 class="section-head">Marks Breakup</h2>
+      <table class="marks">
+        <tr><td>Mid-sem</td><td>30</td></tr>
+        <tr><td>End-sem</td><td>50</td></tr>
+        <tr><td>Class test + Tutorial</td><td>20</td></tr>
+        <tr><td>Total</td><td>100</td></tr>
+      </table>
+    </section>
+
+    <section class="page" id="tutorial">
+      <h2 class="section-head">Tutorials</h2>
+      <div class="card"><p><strong>Tutors Information</strong></p><p>Tutorial sessions will be held every week.</p></div>
+      <div class="card">
+        <h3>Tutorial Sheets</h3>
+        <ul class="filelist">
+          <li><span class="icon"></span><a href="assets/pdfs/Tutorial_1.pdf">Tutorial_1.pdf</a><span class="desc">Tutorial 1</span></li>
+          <!-- <li><span class="icon"></span><a href="assets/pdfs/PoW_Tutorial_2.pdf">PoW_Tutorial_2.pdf</a><span class="desc">Tutorial 2</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/PoW_Tutorial_3.pdf">PoW_Tutorial_3.pdf</a><span class="desc">Tutorial 3</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/PoW_Tutorial_4.pdf">PoW_Tutorial_4.pdf</a><span class="desc">Tutorial 4</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Extra_Q.pdf">Extra_Q.pdf</a><span class="desc">Extra Questions</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Tutorial5.pdf">Tutorial5.pdf</a><span class="desc">Tutorial 5</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Tutorial_6__Physics_of_Waves_.pdf">Tutorial_6__Physics_of_Waves_.pdf</a><span class="desc">Tutorial 6</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Tutorial_7.pdf">Tutorial_7.pdf</a><span class="desc">Tutorial 7</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Tutorial___8.pdf">Tutorial___8.pdf</a><span class="desc">Tutorial 8</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Tutorial_9.pdf">Tutorial_9.pdf</a><span class="desc">Tutorial 9</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Tutorial-10.pdf">Tutorial-10.pdf</a><span class="desc">Tutorial 10</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Tutorial_11.pdf">Tutorial_11.pdf</a><span class="desc">Tutorial 11</span></li> -->
+        </ul>
+      </div>
+      <section class="pdf-panel active tutorial-pdf-panel" id="tutorialPdfPanel" aria-live="polite">
+        <div class="pdf-panel-header">
+          <div>
+            <span class="pill">Tutorial PDF Preview</span>
+            <h3 id="tutorialPdfTitle">Tutorial_1.pdf</h3>
+          </div>
+          <a class="open-pdf-link ready" id="tutorialOpenPdfLink" href="assets/pdfs/Tutorial_1.pdf" target="_blank" rel="noopener">Open in new tab</a>
+        </div>
+        <iframe id="tutorialPdfViewer" src="assets/pdfs/Tutorial_1.pdf" title="Tutorial PDF preview"></iframe>
+        <p class="filenote">This panel previews the selected tutorial PDF directly on the page. Click another PDF name above to load it here.</p>
+      </section>
+      <div class="card">
+        <h3>Tutorial Solutions</h3>
+        <ul class="filelist">
+          <!-- <li><span class="icon"></span><a href="assets/pdfs/PoW_Tutorial_1(Solutions).pdf">PoW_Tutorial_1(Solutions).pdf</a><span class="desc">Tutorial 1 Solution</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/PoW_Tutorial_2(Solutions).pdf">PoW_Tutorial_2(Solutions).pdf</a><span class="desc">Tutorial 2 Solution</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/PoW_Tutorial_3(Solutions).pdf">PoW_Tutorial_3(Solutions).pdf</a><span class="desc">Tutorial 3 Solution</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/PoW_Tutorial_4(Solutions).pdf">PoW_Tutorial_4(Solutions).pdf</a><span class="desc">Tutorial 4 Solution</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Extra_Q(Solutions).pdf">Extra_Q(Solutions).pdf</a><span class="desc">Extra Questions Solution</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/tutorial_5_sol.pdf">tutorial_5_sol.pdf</a><span class="desc">Tutorial 5 Solution</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Tutorial_6_Solutions.pdf">Tutorial_6_Solutions.pdf</a><span class="desc">Tutorial 6 Solution</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/tutorial7_solutions.pdf">tutorial7_solutions.pdf</a><span class="desc">Tutorial 7 Solution</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Sol_tutorial_8.pdf">Sol_tutorial_8.pdf</a><span class="desc">Tutorial 8 Solution</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Tutorial_9_Solutions.pdf">Tutorial_9_Solutions.pdf</a><span class="desc">Tutorial 9 Solution</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Sol_tutorial_10.pdf">Sol_tutorial_10.pdf</a><span class="desc">Tutorial 10 Solution</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Tutorial_11_solution.pdf">Tutorial_11_solution.pdf</a><span class="desc">Tutorial 11 Solution</span></li> -->
+        </ul>
+      </div>
+      <h2 class="section-head">Contacts</h2>
+      <div class="card contact-grid">
+        <div class="row"><span>Diganta Samanta</span><a href="mailto:digantasamanta2@gmail.com">digantasamanta2@gmail.com</a></div>
+        <div class="row"><span>Ayan Das</span><a href="mailto:ayand7@kgpian.iitkgp.ac.in">ayand7@kgpian.iitkgp.ac.in</a></div>
+        <div class="row"><span>Saptadeep Chatterjee</span><a href="mailto:saptadeepc.physics25@kgpian.iitkgp.ac.in">saptadeepc.physics25@kgpian.iitkgp.ac.in</a></div>
+        <div class="row"><span>Dipanwita Mondal</span><a href="mailto:dipanwita348@gmail.com">dipanwita348@gmail.com</a></div>
+        <div class="row"><span>Paritosh Maity</span><a href="mailto:paritoshmaity.98@gmail.com">paritoshmaity.98@gmail.com</a></div>
+        <div class="row"><span>Bidhan Mandal</span><a href="mailto:bidhan23@kgpian.iitkgp.ac.in">bidhan23@kgpian.iitkgp.ac.in</a></div>
+        <div class="row"><span>Soumyadiksha Halder</span><a href="mailto:soumyadikshah25@kgpian.iitkgp.ac.in">soumyadikshah25@kgpian.iitkgp.ac.in</a></div>
+        <div class="row"><span>Arijit Sikder</span><a href="mailto:mearijitsikder25@kgpian.iitkgp.ac.in">mearijitsikder25@kgpian.iitkgp.ac.in</a></div>
+      </div>
+    </section>
+
+    <section class="page" id="useful">
+      <h2 class="section-head">Books and Useful Links</h2>
+      <div class="card">
+        <ul class="plain">
+          <li>Lecture Notes &amp; Problems bank for Physics - R. S. Saraswat and G. P. Sastry</li>
+          <li>Oscillations and Waves - S. Bharadwaj and S. P. Khastagir</li>
+          <li>Vibration &amp; Waves - A. P. French</li>
+          <li>Waves (Berkeley Physics Course, Volume 3) - F. S. Crawford <em>(Advanced)</em></li>
+          <li>Optics - E. Hecht</li>
+          <li>Concepts of Modern Physics - A. Beiser</li>
+          <li>Quantum Theory - D. Bohm <em>(Advanced)</em></li>
+        </ul>
+      </div>
+      <div class="card">
+        <ul class="filelist">
+          <li><span class="icon"></span><a href="assets/pdfs/Bharadwaj_Waves_and_Oscillations_25_09_2016.pdf">Bharadwaj_Waves_and_Oscillations_25_09_2016.pdf</a><span class="desc">Lecture notes by Prof. Somnath Bharadwaj and Prof. Pratik Khastgir</span></li>
+          <li><span class="icon"></span><a href="assets/pdfs/Lecture Notes_RSS_GPS_compressed.pdf">Lecture Notes_RSS_GPS_compressed.pdf</a><span class="desc">Lecture notes by Prof. R. S. Saraswat and Prof. G. P. Sastry</span></li>
+        </ul>
+      </div>
+      <section class="pdf-panel useful-pdf-panel" id="usefulPdfPanel" aria-live="polite">
+        <div class="pdf-panel-header">
+          <div>
+            <span class="pill">Useful Stuff PDF Preview</span>
+            <h3 id="usefulPdfTitle">Select a PDF to preview</h3>
+          </div>
+          <a class="open-pdf-link" id="usefulOpenPdfLink" href="#" target="_blank" rel="noopener">Open in new tab</a>
+        </div>
+        <iframe id="usefulPdfViewer" title="Useful Stuff PDF preview"></iframe>
+        <p class="filenote">Click a PDF name above to preview it here.</p>
+      </section>
+    </section>
+  </main>
+
+  <footer>© Physics of Waves, Autumn 2026 — All Rights Reserved</footer>
+  <script src="script.js?v=4"></script>
+</body>
+</html>
